@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ===== PROFESSIONAL PROJECT SECTION ===== */
+
+.projects {
+    min-height: 100vh;
+    padding: 110px 8% 80px;
+    text-align: center;
+}
+
+.project-heading {
+    font-size: 42px;
+    color: #ffffff;
+    font-weight: 800;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.project-heading span {
+    color: #00eaff;
+    text-shadow: 0 0 15px rgba(0, 234, 255, 0.4);
+}
+
+.project-subtitle {
+    color: #cbd5e1;
+    font-size: 16px;
+    margin-bottom: 55px;
+    letter-spacing: 1px;
+}
+
+/* GRID */
+
+.project-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+/* CARD */
+
+.project-card {
+    position: relative;
+    background: linear-gradient(
+        145deg,
+        rgba(10, 20, 55, 0.95),
+        rgba(12, 40, 90, 0.85)
+    );
+
+    border: 1px solid rgba(0, 234, 255, 0.25);
+    border-radius: 22px;
+    padding: 35px;
+
+    text-align: left;
+    overflow: hidden;
+
+    transition: 0.4s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* LIGHT EFFECT */
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(0, 234, 255, 0.08),
+        transparent
+    );
+
+    transition: 0.6s;
+}
+
+.project-card:hover::before {
+    left: 100%;
+}
+
+/* HOVER */
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: #00eaff;
+    box-shadow: 0 15px 35px rgba(0, 234, 255, 0.15);
+}
+
+/* ICON */
+
+.project-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 35px;
+    background: rgba(0, 234, 255, 0.1);
+    border: 1px solid rgba(0, 234, 255, 0.25);
+
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+/* TITLE */
+
+.project-card h3 {
+    color: #ffffff;
+    font-size: 25px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* DESCRIPTION */
+
+.project-card p {
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* TECHNOLOGIES */
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.project-tech span {
+    color: #00eaff;
+    background: rgba(0, 234, 255, 0.08);
+    border: 1px solid rgba(0, 234, 255, 0.25);
+
+    padding: 8px 15px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* OUTPUT BUTTON */
+
+.output-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 13px 25px;
+
+    background: linear-gradient(135deg, #00eaff, #38bdf8);
+    color: #06142c;
+
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+
+    border-radius: 12px;
+    border: none;
+
+    transition: 0.3s ease;
+}
+
+.output-btn:hover {
+    background: #ffffff;
+    color: #07152f;
+    box-shadow: 0 0 25px rgba(0, 234, 255, 0.4);
+    transform: scale(1.04);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .projects {
+        padding: 90px 5% 50px;
+    }
+
+    .project-heading {
+        font-size: 32px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project-card {
+        padding: 28px;
+    }
+
+    .project-card h3 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 400px) {
+    .project-card {
+        padding: 22px;
+    }
+
+    .project-heading {
+        font-size: 28px;
+    }
+
+    .output-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+    </style>
+</head>
+<body>
+       <nav>
+        <h1 class="logo">Salahoddin.</h1>
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
+            <li>
+                <a href="project.html">Project</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+      <section class="projects" id="project">
+        <h2 class="project-heading">My <span>Projects</span></h2>
+        <p class="project-subtitle">Some Projects I have built</p>
+
+        <div class="project-container">
+
+
+            <!-- Calculator -->
+             <div class="project-card">
+                <div class="project-icon">🧮</div>
+                <h3>Calculator</h3>
+                <p>
+                    A Simple and Interactive calculator that performs
+                    basic mathematical calculations with a clean design.
+                </p>
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Javascript</span>
+                </div>
+                <a href="https://guileless-croissant-87029c.netlify.app" target="_blank" class="output-btn">View Output</a>
+             </div>
+
+             <!-- Tic Tac Toe -->
+              <div class="project-card">
+                <div class="project-icon">🎮</div>
+                <h3>Tic Tac Toe Game</h3>
+                <p>
+                    An integractive Tic Tac Toe game with gameplay,
+                    player options and a modern gaming interface.
+                </p>
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Javascript</span>
+                </div>
+                <a href="https://tranquil-souffle-bf52e6.netlify.app" target="_blank" class="output-btn">View Output</a>
+              </div>
+
+
+
+              <!-- Typing App -->
+              <div class="project-card">
+                <div class="project-icon">⌨️</div>
+                <h3>Typing speed Test</h3>
+                <p>
+                    A Typing practice application to test typing speed,
+                    accuracy and improve typing skills.
+                </p>
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Javascript</span>
+                </div>
+                <a href="https://zingy-gumdrop-279d20.netlify.app" target="_blank" class="output-btn">View Output</a>
+              </div>
+
+
+
+               <!-- Tools App -->
+              <div class="project-card">
+                <div class="project-icon">🛠️</div>
+                <h3>Tools App</h3>
+                <p>
+                    A collection of useful tools in one application with a simple and user-friendly interface.
+                </p>
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Javascript</span>
+                </div>
+                <a href="https://glowing-crisp-4f3508.netlify.app" target="_blank" class="output-btn">View Output</a>
+              </div>
+
+
+                <!-- Student Management system -->
+                 <div class="project-card">
+                    <div class="project-icon">👨‍🎓</div>
+                    <h3>Student Management System</h3>
+                    <p>
+                        A complete system to manage student records, grades, attendance and fees for schools & colleges.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Javascript</span>
+                    </div>
+                    <a href="https://kaleidoscopic-meringue-026136.netlify.app" target="_blank" class="output-btn">
+                        View Output
+                    </a>
+                 </div>
+
+                  <!-- Amazone-clone -->
+             <div class="project-card">
+                    <div class="project-icon">🛒</div>
+                    <h3>Amazone clone</h3>
+                    <p>
+                        Full Amazon UI clone with cart, product listing, search and checkout simulation.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Javascript</span>
+                    </div>
+                    <a href="https://fascinating-kitsune-aab5ea.netlify.app" target="_blank" class="output-btn">
+                        View Output
+                    </a>
+                 </div>
+            </div>
+
+
+           
+
+            
+      </section>
+     <script src="script.js"></script>
+</body>
+</html>

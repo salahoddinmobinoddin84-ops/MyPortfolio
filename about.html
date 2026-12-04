@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        
+        
+        .about-section{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            padding: 80px 8%;
+            align-items: center;
+            min-height: 90vh;
+        }
+
+        .about-text{
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-text h1{
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .about-text h1 span{
+            color: #2563eb;
+        }
+
+        .about-text p{
+            color: #a1a1aa;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .skills{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .skills span{
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .skills span:hover{
+            border-color: #2563eb;
+            color: #2563eb;
+        }
+
+        .about-stats{
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .stat h3{
+            font-size: 24px;
+            color: #2563eb;
+
+        }
+
+        .stat p{
+            font-size: 13px;
+            color: #888;
+            margin: 0;
+        }
+
+
+        .about-right{
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 5px solid #00eaff;
+            box-shadow: 
+            0 0 15px #00eaff,
+            0 0 30px #00eaff,
+            0 0 50px #00eaff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+
+        }
+
+        .about-right img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        @media(max-width: 768px){
+            .about-section{
+                flex-direction: column-reverse;
+                text-align: center;
+
+            }
+            .about-right img{
+                width: 250px;
+                height: 350px;
+            }
+            .stat{
+                justify-content: center;
+            }
+            .skills{
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h1 class="logo">Salahoddin.</h1>
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
+            <li>
+                <a href="project.html">Project</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="about-section">
+        <div class="about-text">
+            <h1>About <span>Me</span></h1>
+            <p>
+                Hi, I'm <b>Salahoddin</b>, a passionate and enthusiastic Web Developer.
+                I enjoy creating modern, responsive, and user-friendly website using
+                HTML, CSS, and Javascript. I love learning new technologies, solving 
+                problems, and building creative projects.
+            </p>
+            <p>
+                My goal is to become a professional Full Stack Developer and build 
+                Useful web applications that help people.
+            </p>
+
+            <p>
+                Currently I'm improving my Javascript and learning React to become a Full Stack Developer.
+            </p>
+
+
+            <div class="skills">
+                <span>HTML - Good</span>
+                <span>CSS - Good</span>
+                <span>Javascript - Basic</span>
+                <span>Learning React</span>
+
+            </div>
+
+            <div class="about-stats">
+                <div class="stat">
+                    <h3>10</h3>
+                    <p>Projects</p>
+                </div>
+
+                <div class="stat">
+                    <h3>6 Months</h3>
+                    <p>Learning</p>
+                </div>
+
+                <div class="stat">
+                    <h3>100%</h3>
+                    <p>Dedication</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="about-right">
+            <img src="images/salahoddin.jpg" alt="My Photo">
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

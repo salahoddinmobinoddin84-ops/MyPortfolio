@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 6%;
+    box-sizing: border-box;
+    background: linear-gradient(120deg, #050505, #071d55, #087bd5);
+    color: white;
+}
+
+.home-left {
+    width: 60%;
+}
+
+.home-left h3 {
+    font-size: 28px;
+}
+
+.home-left h1 {
+    font-size: 55px;
+    margin: 5px 0;
+}
+
+.home-left h2 {
+    font-size: 35px;
+}
+
+.home-left p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.buttons a {
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn1, .btn3 {
+    background: #00bfff;
+    color: white;
+}
+
+.btn2 {
+    border: 2px solid #00bfff;
+    color: white;
+}
+
+.btn1,
+.btn2,
+.btn3{
+    border: 2px solid cyan;
+    border-radius: 50px;
+}
+
+.buttons a:hover {
+    background: white;
+    color: blue;
+}
+
+.home-right {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.home-right img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00cfff;
+    box-shadow: 0 0 20px #00cfff, 0 0 50px #008cff;
+}
+
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-left, .home-right {
+        width: 100%;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .home-right {
+        margin-top: 35px;
+    }
+
+    .home-right img {
+        width: 230px;
+        height: 230px;
+    }
+}
+.btn1,
+.btn2,
+.btn3{
+    border-radius: 20px !important;
+}
+    </style>
+</head>
+<body>
+    <nav>
+    <h1 class="logo">Salahoddin.</h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="project.html">Project</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="home">
+
+    <!-- LEFT SIDE -->
+    <div class="home-left">
+
+        <h3>Hello I'm</h3>
+
+        <h1>Salahoddin</h1>
+
+        <h2>Web Developer</h2>
+
+        <p>
+            I build modern, responsive, and interactive websites
+            using HTML, CSS and JavaScript, Proficient in developing
+            complete front-end solutions from scratch.
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="buttons">
+
+            <a href="project.html" class="btn1">
+                My Projects
+            </a>
+
+            <a href="contact.html" class="btn2">
+                Contact
+            </a>
+
+            <a href="Resume/Salahoddin_Shaikh_Resume.pdf" download class="btn3">
+                Download Resume
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+    <div class="home-right">
+
+        <img src="Images/salahoddin.jpg" alt="Salahoddin">
+
+    </div>
+
+</div>
+    <script src="script.js"></script>
+</body>
+</html
